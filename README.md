@@ -7,8 +7,8 @@ A Next.js app for browsing GoDaddy's public GitHub repositories.
 1. **Clone the repository:**
 
    ```
-   git clone <your-repo-url>
-   cd godaddy-repos-app
+   git clone https://github.com/ishanhere/gd_git_repos
+   cd gd_git_repos
    ```
 
 2. **Install dependencies:**
